@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>സിദ്റത്തുൽ മുൻതഹ · First Copy Giveaway | Fahis Vallikkunnu</title>
+  <meta
+    name="description"
+    content="Sidrathul Munthaha (സിദ്റത്തുൽ മുൻതഹ) Book Launch Giveaway by Fahis Vallikkunnu — 10 signed first copies and 50% reader discount."
+  />
+  <meta
+    name="keywords"
+    content="Fahis Vallikkunnu, ഫാഹിസ് വള്ളിക്കുന്ന്, Sidrathul Munthaha, സിദ്റത്തുൽ മുൻതഹ, Malayalam novel giveaway"
+  />
+  <meta name="author" content="Fahis Vallikkunnu" />
+  <meta name="theme-color" content="#F8F5FF" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="സിദ്റത്തുൽ മുൻതഹ · First Copy Giveaway | Fahis Vallikkunnu" />
+  <meta
+    property="og:description"
+    content="ഈ നോവലിന്റെ ആദ്യ കോപ്പി ലഭിക്കുന്ന ഭാഗ്യശാലി ഒരുപക്ഷേ നിങ്ങളാകാം! 10 signed copies & 50% reader discount."
+  />
+  <meta property="og:image" content="assets/books/sidrathul-munthaha-cover.jpg" />
+  <meta property="og:locale" content="ml_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="സിദ്റത്തുൽ മുൻതഹ · First Copy Giveaway | Fahis Vallikkunnu" />
+  <meta
+    name="twitter:description"
+    content="Sidrathul Munthaha (സിദ്റത്തുൽ മുൻതഹ) Book Launch Giveaway by Fahis Vallikkunnu."
+  />
+  <meta name="twitter:image" content="assets/books/sidrathul-munthaha-cover.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Typography: Cormorant Garamond, Inter, Manjari & Noto Sans Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manjari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=6" />
+</head>
+<body class="is-loading giveaway-only-body">
+  <a class="skip-link" href="#mainContent">Skip to giveaway</a>
+
+  <!-- Minimal Page Loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="page-loader__inner">
+      <span class="page-loader__monogram">Fahis Vallikkunnu</span>
+      <span class="page-loader__ml" lang="ml">സിദ്റത്തുൽ മുൻതഹ</span>
+      <div class="page-loader__line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Minimal Top Header -->
+  <header class="site-header site-header--minimal" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#giveaway" class="brand-logo" aria-label="Fahis Vallikkunnu — സിദ്റത്തുൽ മുൻതഹ Giveaway">
+        <span class="brand-logo__en">Fahis Vallikkunnu</span>
+        <span class="brand-logo__ml" lang="ml">ഫാഹിസ് വള്ളിക്കുന്ന്</span>
+      </a>
+
+      <div class="site-header__actions">
+        <button
+          type="button"
+          class="header-giveaway-pill"
+          id="headerNameBtn"
+          lang="ml"
+          aria-label="പേര് നൽകുക അല്ലെങ്കിൽ മാറ്റുക"
+        >
+          സിദ്റത്തുൽ മുൻതഹ · Giveaway
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Giveaway Experience -->
+  <main id="mainContent">
+    <section
+      class="giveaway-section giveaway-section--standalone section-pad"
+      id="giveaway"
+      aria-labelledby="giveawayHeading"
+    >
+      <div class="container" id="giveawayMount">
+        <!-- Populated by js/giveaway.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer site-footer--minimal">
+    <div class="container site-footer__minimal-inner">
+      <p class="site-footer__copyright">
+        &copy; <span id="currentYear"></span> Fahis Vallikkunnu · <span lang="ml">ഫാഹിസ് വള്ളിക്കുന്ന്</span>
+      </p>
+      <div class="footer-social-icons" id="footerSocialMount"></div>
+    </div>
+  </footer>
+
+  <!-- Personalized Giveaway Welcome Popup -->
+  <div
+    class="welcome-popup"
+    id="welcomePopup"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="welcomePopupHeading"
+    aria-describedby="welcomePopupDesc"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="welcome-popup__backdrop" data-close-welcome></div>
+    <div class="welcome-popup__card" tabindex="-1">
+      <button
+        type="button"
+        class="icon-close-btn welcome-popup__close"
+        id="welcomePopupClose"
+        aria-label="Close welcome dialog"
+      >
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="welcome-popup__eyebrow" lang="ml">സിദ്റത്തുൽ മുൻതഹ · First Copy Giveaway</div>
+
+      <h2 class="welcome-popup__heading" id="welcomePopupHeading" lang="ml">
+        നമുക്ക് പരിചയപ്പെടാം! 🤍
+      </h2>
+      <p class="welcome-popup__desc" id="welcomePopupDesc" lang="ml">
+        നിങ്ങളുടെ പേര് എന്താണ്?
+      </p>
+
+      <form class="welcome-popup__form" id="welcomeNameForm" novalidate>
+        <div class="welcome-popup__field">
+          <label for="visitorNameInput" class="sr-only">നിങ്ങളുടെ പേര് എന്താണ്?</label>
+          <input
+            type="text"
+            id="visitorNameInput"
+            name="visitorName"
+            class="welcome-popup__input"
+            placeholder="നിങ്ങളുടെ പേര് ഇവിടെ നൽകുക"
+            maxlength="60"
+            autocomplete="given-name"
+            required
+          />
+          <p class="welcome-popup__error" id="welcomeNameError" role="alert" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full welcome-popup__submit" id="welcomeSubmitBtn">
+          <span lang="ml">തുടരാം</span>
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Site Modules -->
+  <script src="js/config.js?v=6" defer></script>
+  <script src="js/giveaway.js?v=6" defer></script>
+  <script src="js/script.js?v=6" defer></script>
+</body>
+</html>
